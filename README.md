@@ -42,4 +42,7 @@ Through this project, I gained hands-on experience in:
 | **P11** | **Velocity Spike:** Identify users whose peak monthly transaction count is at least five times their average monthly transaction count. |
 | **P12** | **Geographic Impossibility:** Identify users making transactions from different cities within 60 minutes. |
 
+👩‍💻 Author
+Sumit Prakash.
 
+Data Analytics and Data Science Student
