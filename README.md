@@ -42,6 +42,16 @@ Through this project, I gained hands-on experience in:
 | **P11** | **Velocity Spike:** Identify users whose peak monthly transaction count is at least five times their average monthly transaction count. |
 | **P12** | **Geographic Impossibility:** Identify users making transactions from different cities within 60 minutes. |
 
+
+📊 Dataset Information
+Dataset: Simulated Indian fintech transactions
+Total Transactions: Approximately 200,000
+Unique Users: Approximately 14,700
+Time Period: January 2024 – June 2024
+Database Name: redflag
+Main Table: transactions
+The original dataset is provided separately by The Unlox Academy.
+
 👩‍💻 Author
 Sumit Prakash.
 
